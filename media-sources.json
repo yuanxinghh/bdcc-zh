@@ -1,0 +1,13 @@
+{
+  "assets": [
+    {
+      "file": "assets/bdcc-original-cover.png",
+      "source_page": "https://rahimew.itch.io/bdcc",
+      "source_url": "https://img.itch.zone/aW1nLzkxNDM0NDcucG5n/original/xe5UHV.png",
+      "credit": "RahiMew / Alexofp",
+      "usage": "Original release-page cover, unmodified; linked back to author",
+      "sha256": "947f95628f8020409dcf1c2dfdc14cbcf59ad66ee0d82584a84d2c456d6968ce"
+    }
+  ],
+  "notice": "本项目不拥有原作与原始美术素材版权；仅发布非官方汉化补丁及配套工具，不含游戏本体。"
+}
